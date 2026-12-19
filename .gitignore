@@ -1,0 +1,30 @@
+# Build outputs & ISOs
+build/
+*.iso
+*.img
+*.elf
+*.bin
+
+# Compiled object files & archives (including stale in-tree artifacts)
+*.o
+*.obj
+*.a
+*.d
+*.slo
+*.lo
+
+# Archive folder (remove this line if you want to track archived desktop files)
+archive/
+
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editors & swap files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
