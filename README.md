@@ -1,5 +1,5 @@
 
-# **IMPORTANT WARNING: this may break hearts, but this is a vibecoded project.**
+> [!**IMPORTANT WARNING: this may break hearts, but this is a vibecoded project.**]
 
 # myos (`kgui`)
 
