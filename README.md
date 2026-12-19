@@ -1,3 +1,6 @@
+
+# **IMPORTANT WARNING: this may break hearts, but this is a vibecoded project.**
+
 # myos (`kgui`)
 
 A 32-bit x86 (`i686-elf`) hobby operating system with a framebuffer-backed desktop environment (`kgui`), modular subsystems (`fs`, `pkg`, `shell`), and Multiboot ISO packaging.
